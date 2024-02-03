@@ -72,7 +72,7 @@ https://www.hisour.com/ornament-in-art-28247/
 
 https://www.amazon.de/Language-Ornament-World-Art/dp/0500203431
 
-## Parameter
+# Parameter
 https://en.wikipedia.org/wiki/Parameter
 
 https://en.wikipedia.org/wiki/Coefficient
@@ -94,7 +94,7 @@ https://blog.colornavigator.net/what-is-color
 
 https://www.hunterlab.com/blog/what-is-color-and-how-do-we-see-color/
 
-## Tone in Music
+# Tone in Music
 https://en.wikipedia.org/wiki/Musical_tone
 
 http://www.smackmypitchup.com/smpu/?sec=content&id=78&topid=123
@@ -160,7 +160,7 @@ https://www.adobe.com/creativecloud/photography/hub/guides/what-is-color-contras
 
 https://digitalaccessibility.unc.edu/resources/top-10-tips/color-contrast/
 
-## Music Interval
+# Music Interval
 https://en.wikipedia.org/wiki/Interval_(music)
 
 https://www.britannica.com/eb/article-9042627/interval
@@ -171,7 +171,7 @@ https://www.youtube.com/watch?v=jNbCoU1lPFo
 
 https://www.musicca.com/intervals
 
-## Changes
+# Changes
 https://www.merriam-webster.com/dictionary/change
 
 https://support.atlassian.com/jira-service-management-cloud/docs/what-are-changes/
@@ -182,7 +182,7 @@ https://www.doubtnut.com/qna/646956219
 
 https://www.vocabulary.com/dictionary/change
 
-## Vibration
+# Vibration
 https://en.wikipedia.org/wiki/Vibration
 
 http://www.noisestructure.com/products/MPE_SDOF.php
@@ -193,7 +193,7 @@ https://www.britannica.com/science/vibration
 
 https://testbook.com/physics/what-is-vibration
  
-## Evolution 
+# Evolution 
 https://plato.stanford.edu/entries/evolution/
 
 https://en.wikipedia.org/wiki/Evolution
