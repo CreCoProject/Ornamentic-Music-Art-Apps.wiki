@@ -40,10 +40,34 @@ http://podcomplex.com/guide/physics.html
 http://www.phys.unsw.edu.au/~jw/hearing.html
 http://www.audiodesignline.com/howto/audioprocessing/193303241
 
-Composition 
-Wide Sound
-Vibrato
-Sequence
+# Composition 
+https://en.wikipedia.org/wiki/Musical_composition
+http://www.artofcomposing.com/how-to-compose-music-101
+http://www.compositiontoday.com/
+https://web.archive.org/web/20190521185440/http://www.bsmny.org/exploring-music/features/practical-guides/a-beginners-guide-to-composing/
+https://www.wikihow.com/Compose-Music
+
+# Wide Sound
+https://www.youtube.com/watch?v=SD6qcP_zYaM
+https://www.youtube.com/watch?v=yqJi41AJc4o
+https://www.youtube.com/watch?v=Ww-2TtxrZTw
+https://widesound.io/
+https://pixabay.com/de/sound-effects/search/wide/
+
+# Vibrato
+https://www.youtube.com/watch?v=OhyHT_GvZNE
+https://www.youtube.com/watch?v=AErnH6CRz4M
+https://www.youtube.com/watch?v=ULPWNpgu1Rw
+https://en.wikipedia.org/wiki/Vibrato
+https://commons.wikimedia.org/wiki/Category:Vibrato_(music)
+
+# Sequence
+https://en.wikipedia.org/wiki/Sequence
+https://encyclopediaofmath.org/index.php?title=Sequence
+https://en.wikipedia.org/wiki/Sequence_(music)
+https://en.wikipedia.org/wiki/Chord_progression
+https://en.wikipedia.org/wiki/Melodic_pattern
+
 Change
 Quint
 Dominant
