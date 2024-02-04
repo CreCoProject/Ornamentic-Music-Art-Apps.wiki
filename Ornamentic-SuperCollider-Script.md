@@ -122,7 +122,7 @@ https://dictionary.onmusic.org/terms/2769-quint
 
 https://en.wikipedia.org/wiki/Interval_(music)
 
-## Dominant
+# Dominant
 https://en.wikipedia.org/wiki/Dominant_(music)
 
 https://www.youtube.com/watch?v=0k6Rk5hqvh0
